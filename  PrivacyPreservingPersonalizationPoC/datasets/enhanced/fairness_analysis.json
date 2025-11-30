@@ -1,0 +1,104 @@
+{
+  "gender": {
+    "Female": {
+      "total_interactions": 24162,
+      "click_rate": 0.27559804651932784,
+      "cart_rate": 0.036669149904809205,
+      "avg_frequency": 2.211282178627597
+    },
+    "Male": {
+      "total_interactions": 23627,
+      "click_rate": 0.20976002031574045,
+      "cart_rate": 0.021077580733906125,
+      "avg_frequency": 2.075718457696703
+    },
+    "Non-binary": {
+      "total_interactions": 2211,
+      "click_rate": 0.23473541383989144,
+      "cart_rate": 0.027137042062415198,
+      "avg_frequency": 2.217548620533695
+    }
+  },
+  "ethnicity": {
+    "Hispanic": {
+      "total_interactions": 8554,
+      "click_rate": 0.24070610240823007,
+      "cart_rate": 0.030628945522562543,
+      "avg_frequency": 2.144259995323825
+    },
+    "White": {
+      "total_interactions": 30644,
+      "click_rate": 0.24389766349040595,
+      "cart_rate": 0.02819475264325806,
+      "avg_frequency": 2.1486751076882915
+    },
+    "Asian": {
+      "total_interactions": 2930,
+      "click_rate": 0.2447098976109215,
+      "cart_rate": 0.029351535836177476,
+      "avg_frequency": 2.1617747440273036
+    },
+    "Other": {
+      "total_interactions": 218,
+      "click_rate": 0.26605504587155965,
+      "cart_rate": 0.03211009174311927,
+      "avg_frequency": 2.0871559633027523
+    },
+    "Mixed": {
+      "total_interactions": 654,
+      "click_rate": 0.22935779816513763,
+      "cart_rate": 0.02599388379204893,
+      "avg_frequency": 2.1039755351681957
+    },
+    "Native American": {
+      "total_interactions": 446,
+      "click_rate": 0.2242152466367713,
+      "cart_rate": 0.03139013452914798,
+      "avg_frequency": 2.10762331838565
+    },
+    "Black": {
+      "total_interactions": 6554,
+      "click_rate": 0.24046383887702166,
+      "cart_rate": 0.029600244125724748,
+      "avg_frequency": 2.1489166920964298
+    }
+  },
+  "age_group": {
+    "46-55": {
+      "total_interactions": 10211,
+      "click_rate": 0.21574772304377632,
+      "cart_rate": 0.02330819704240525,
+      "avg_frequency": 2.1127215747723045
+    },
+    "36-45": {
+      "total_interactions": 12389,
+      "click_rate": 0.2400516587295181,
+      "cart_rate": 0.028654451529582695,
+      "avg_frequency": 2.160142061506175
+    },
+    "18-25": {
+      "total_interactions": 7110,
+      "click_rate": 0.27158931082981713,
+      "cart_rate": 0.03375527426160337,
+      "avg_frequency": 2.2057665260196906
+    },
+    "56-65": {
+      "total_interactions": 5009,
+      "click_rate": 0.22299860251547216,
+      "cart_rate": 0.028748253144340187,
+      "avg_frequency": 2.0580954282291875
+    },
+    "26-35": {
+      "total_interactions": 12554,
+      "click_rate": 0.26429823163931815,
+      "cart_rate": 0.03162338696829696,
+      "avg_frequency": 2.1958738250756733
+    },
+    "65+": {
+      "total_interactions": 2727,
+      "click_rate": 0.21672167216721672,
+      "cart_rate": 0.02566923359002567,
+      "avg_frequency": 2.00990099009901
+    }
+  }
+}
